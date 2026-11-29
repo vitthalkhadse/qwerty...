@@ -39,3 +39,6 @@ Thumbs.db
 node_modules/
 dist/
 build/
+
+# Local secrets and credentials
+/gitops/k8s/secrets.yml

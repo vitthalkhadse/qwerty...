@@ -1,0 +1,7 @@
+-- Quick seed for qwerty (run against products_db). Images are chosen by product name in product-service.
+INSERT INTO products (id, name, slug, description, short_description, sku, brand, category_id, price, compare_price, inventory_quantity, is_featured) VALUES
+('a1000000-0000-4000-8000-000000000001', 'Classic T-Shirt', 'classic-t-shirt', 'Soft cotton t-shirt with the qwerty mark. Perfect for class and weekends.', 'Everyday cotton tee', 'TEE-001', 'qwerty', '10000000-0000-0000-0000-000000000001', 19.00, 25.00, 100, true),
+('a1000000-0000-4000-8000-000000000002', 'Campus Hoodie', 'campus-hoodie', 'Warm fleece hoodie for library nights and early lectures.', 'Cozy campus hoodie', 'HOD-001', 'qwerty', '10000000-0000-0000-0000-000000000001', 39.00, 49.00, 60, true),
+('a1000000-0000-4000-8000-000000000003', 'Snapback Cap', 'snapback-cap', 'Adjustable cap that goes with every outfit.', 'Adjustable cap', 'CAP-001', 'qwerty', '10000000-0000-0000-0000-000000000002', 14.00, 19.00, 80, true),
+('a1000000-0000-4000-8000-000000000004', 'Campus Bag', 'campus-bag', 'Roomy bag for books, laptop and lunch. Built for daily use.', 'Daily carry bag', 'BAG-001', 'qwerty', '10000000-0000-0000-0000-000000000003', 29.00, 39.00, 50, true),
+('a1000000-0000-4000-8000-000000000005', 'Steel Bottle', 'steel-bottle', 'Insulated steel bottle that keeps drinks cold for hours.', 'Insulated bottle', 'BTL-001', 'qwerty', '10000000-0000-0000-0000-000000000004', 16.00, 22.00, 90, true) ON CONFLICT (id) DO NOTHING;

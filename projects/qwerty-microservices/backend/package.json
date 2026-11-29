@@ -1,0 +1,11 @@
+{
+  "name": "boutique-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Boutique backend services (workspace helper scripts)",
+  "scripts": {
+    "dev:services": "concurrently \"npm run dev -w gateway-service\" \"npm run dev -w auth-service\" \"npm run dev -w product-service\" \"npm run dev -w orders-service\" \"npm run dev -w user-service\" \"npm run dev -w order-service\"",
+    "build": "npm run build --workspaces --if-present",
+    "test": "echo \"No backend tests defined\""
+  }
+}
